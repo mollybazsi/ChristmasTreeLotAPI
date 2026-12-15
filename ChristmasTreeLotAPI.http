@@ -1,6 +1,6 @@
 @ChristmasTreeLotAPI_HostAddress = http://localhost:5264
 
-GET {{ChristmasTreeLotAPI_HostAddress}}/weatherforecast/
-Accept: application/json
+@id = 7
+@newId = 25
 
-###
+DELETE {{ChristmasTreeLotAPI_HostAddress}}/api/trees/{{newId}}
